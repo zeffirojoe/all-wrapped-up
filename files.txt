@@ -1,0 +1,13 @@
+engine-e74acecb5e.audio.position.worklet.js
+engine-e74acecb5e.audio.worklet.js
+engine-e74acecb5e.js
+engine-e74acecb5e.wasm
+game-5785b36bcf.pck
+shaders-c0b4c65416.json
+gabarito-latin-wght-normal-d47c15d073.woff2
+berkshire-swash-latin-400-normal-e58e4f091c.woff2
+licenses.txt
+style-3d862709e9.css
+warm-86398bc37b.js
+page-e6b551584d.js
+index.html
