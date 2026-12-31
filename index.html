@@ -10,13 +10,18 @@
 <meta property="og:image" content="https://zeffirojoe.github.io/browser-games/covers/all-wrapped-up.jpg">
 <meta name="theme-color" content="#16233f">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2032%2032'%3E%3Cpath%20d%3D'M4%2012h24v17H4z'%20fill%3D'%23c8322f'%2F%3E%3Cpath%20d%3D'M2%208h28v6H2z'%20fill%3D'%23e0483f'%2F%3E%3Cpath%20d%3D'M13%208h6v21h-6z'%20fill%3D'%23ffd77a'%2F%3E%3Cpath%20d%3D'M16%208C10%208%207%202%2011%202c3%200%205%204%205%206%200-2%202-6%205-6%204%200%201%206-5%206z'%20fill%3D'%23ffd77a'%2F%3E%3C%2Fsvg%3E">
-<link rel="stylesheet" href="style-3d862709e9.css">
+<link rel="stylesheet" href="style-9472b869a8.css">
 </head>
 <body data-mode="">
+<div id="stage">
 <canvas id="view" tabindex="0" aria-label="All Wrapped Up"></canvas>
 
 <div id="pads" hidden><div id="stick" hidden><i></i></div><div id="buttons"></div></div>
 <p id="grab">Click to carry on</p>
+<section class="over" id="other" hidden><div><h2>Playing in another tab</h2><p>This tab has stopped so it can’t write over your progress.</p><button>Play here instead</button></div></section>
+<section class="over" id="full" hidden><div><h2>Progress isn’t being saved</h2><p>This browser won’t let the game store anything, perhaps because it’s a private window. You can still play.</p><button>Carry on</button></div></section>
+<section class="over" id="lost" hidden><div><h2>The picture was lost</h2><p>The graphics card dropped the game. Your progress is saved.</p><button>Open it again</button></div></section>
+</div>
 
 <main id="start">
   <div class="card">
@@ -31,11 +36,8 @@ Push the stick further to sprint</p>
   </div>
 </main>
 
-<section id="turn"><p>Turn your phone sideways to play</p></section>
-<section class="over" id="other" hidden><div><h2>Playing in another tab</h2><p>This tab has stopped so it can’t write over your progress.</p><button>Play here instead</button></div></section>
-<section class="over" id="full" hidden><div><h2>Progress isn’t being saved</h2><p>This browser won’t let the game store anything, perhaps because it’s a private window. You can still play.</p><button>Carry on</button></div></section>
-<section class="over" id="lost" hidden><div><h2>The picture was lost</h2><p>The graphics card dropped the game. Your progress is saved.</p><button>Open it again</button></div></section>
-<script>window.GAME = {"slug":"all-wrapped-up","engine":"engine-e74acecb5e","pack":"game-5785b36bcf.pck","shaders":"shaders-c0b4c65416.json","sizes":{"engine-e74acecb5e.wasm":32012415,"game-5785b36bcf.pck":556032},"touch":{"WALK":{"walk":true,"buttons":[["cancel","Pause"],["jump","Jump"],["interact","Use",true]]},"WRAP":{"buttons":[["cancel","Step away"]]},"BIG":{"buttons":[["cancel","Step away"]]},"CINE":{"buttons":[["cancel","Skip"]]}}};</script>
-<script type="module" src="page-e6b551584d.js"></script>
+<p id="turn">Turn your phone sideways</p>
+<script>window.GAME = {"slug":"all-wrapped-up","engine":"engine-359bb89a86","pack":"game-b276e205a7.pck","shaders":"shaders-c0b4c65416.json","sizes":{"engine-359bb89a86.wasm":32012415,"game-b276e205a7.pck":555824},"touch":{"WALK":{"walk":true,"buttons":[["cancel","Pause"],["jump","Jump"],["interact","Use",true]]},"WRAP":{"buttons":[["cancel","Step away"]]},"BIG":{"buttons":[["cancel","Step away"]]},"CINE":{"buttons":[["cancel","Skip"]]}}};</script>
+<script type="module" src="page-525b81df39.js"></script>
 </body>
 </html>
